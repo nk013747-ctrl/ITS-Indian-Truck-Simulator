@@ -1,4 +1,4 @@
-package com.itsindianoffroad.trucksim;
+package com.its.trucksimulator;
 
 import android.app.Activity;
 import android.os.Bundle;
